@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-blue: #0056D2;
+  --color-primary-orange: #FF7A00;
+  --color-slate-950: #0F172A;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  @apply bg-white text-slate-900 overflow-x-hidden;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-blue to-primary-orange;
+}
